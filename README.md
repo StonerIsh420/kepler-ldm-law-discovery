@@ -218,7 +218,7 @@ Interpretation:
 
 ### 4.2 Plots
 
-- ![id_scatter](https://github.com/StonerIsh420/kepler-ldm-law-discovery/blob/a1dca02fcb0b1d33b06aae60c0cf017fe3bc0b48/kepler_ldm_out/id_scatter.png) 
+![id_scatter](https://github.com/StonerIsh420/kepler-ldm-law-discovery/blob/a1dca02fcb0b1d33b06aae60c0cf017fe3bc0b48/kepler_ldm_out/id_scatter.png) 
 - **In-Distribution**
 
   True \(T\) vs predicted \(T\) for both models within \(a \in [1,5]\).
@@ -226,7 +226,7 @@ Interpretation:
   - Both MLP and LDM sit close to the diagonal.
   - This shows that the black-box network can interpolate the training domain just fine.
 
-- ![ood_scatter](https://github.com/StonerIsh420/kepler-ldm-law-discovery/blob/a1dca02fcb0b1d33b06aae60c0cf017fe3bc0b48/kepler_ldm_out/ood_scatter.png)
+![ood_scatter](https://github.com/StonerIsh420/kepler-ldm-law-discovery/blob/a1dca02fcb0b1d33b06aae60c0cf017fe3bc0b48/kepler_ldm_out/ood_scatter.png)
 - **Out-of-Distribution**
 
   True \(T\) vs predicted \(T\) for \(a \in [10,20]\).
@@ -236,7 +236,7 @@ Interpretation:
 
   This is the "money plot": the LDM keeps the **global power-law**, the MLP doesn’t.
 
-- ![pareto](https://github.com/StonerIsh420/kepler-ldm-law-discovery/blob/a1dca02fcb0b1d33b06aae60c0cf017fe3bc0b48/kepler_ldm_out/pysr_pareto.png)
+![pareto](https://github.com/StonerIsh420/kepler-ldm-law-discovery/blob/a1dca02fcb0b1d33b06aae60c0cf017fe3bc0b48/kepler_ldm_out/pysr_pareto.png)
 - **Error vs Complexity**
 
   Loss (MSE, log-scale) vs expression complexity (tree size) from PySR’s hall of fame.
