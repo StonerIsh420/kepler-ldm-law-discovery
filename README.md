@@ -1,3 +1,7 @@
+![License](https://img.shields.io/badge/license-MIT-blue.svg)
+![Python](https://img.shields.io/badge/python-3.10%2B-green)
+![Status](https://img.shields.io/badge/status-validated-brightgreen)
+
 # Kepler Law Discovery Machine (LDM)
 
 This repo implements the core experiment from the paper:
