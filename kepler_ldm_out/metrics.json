@@ -1,0 +1,50 @@
+{
+  "mlp": {
+    "type": "MLPBaseline",
+    "n_parameters": 8577,
+    "hidden_dim": 64,
+    "n_layers": 4,
+    "mse_id": 0.09215687918485943,
+    "mse_ood": 9530.716241074602,
+    "mae_id": 0.20687966363988114,
+    "mae_ood": 69.96982635990464,
+    "generalization_efficiency": 2.45827269823968e-06
+  },
+  "ldm": {
+    "type": "KeplerSymbolicLDM",
+    "n_symbolic_params": 3,
+    "equation_sympy": "6.3113027*x0**1.4969386/sqrt(x1)",
+    "mse_id": 0.0008941945280484222,
+    "mse_ood": 2.2831579109867013,
+    "mae_id": 0.026769089326109018,
+    "mae_ood": 1.3615884250289751,
+    "generalization_efficiency": 0.0005603218003057986,
+    "estimated_exponents": {
+      "alpha": 1.4969385999999998,
+      "beta": -0.49999999999999856
+    }
+  },
+  "config": {
+    "n_train": 4096,
+    "n_val": 1024,
+    "n_test_id": 2048,
+    "n_test_ood": 2048,
+    "sigma": 0.1,
+    "seed": 0,
+    "mlp": {
+      "hidden_dim": 64,
+      "n_hidden": 3,
+      "batch_size": 256,
+      "lr": 0.001,
+      "epochs": 300,
+      "weight_decay": 0.0
+    },
+    "pysr": {
+      "niterations": 300,
+      "populations": 4,
+      "population_size": 64,
+      "maxsize": 20,
+      "procs": 1
+    }
+  }
+}
